@@ -5,10 +5,10 @@ Welcome to the GAD375Prototyper wiki!
 1. Collider Triggered Interaction
 1. Creating Dialogue
 1. Commands
-  1. move
-  1. teleport
-  1. show / hide
-  1. enable / disable
-  1. animate
-  1. sound
+11. move
+11. teleport
+11. show / hide
+11. enable / disable
+11. animate
+11. sound
 1. Best Practices   
