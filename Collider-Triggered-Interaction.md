@@ -1,0 +1,1 @@
+Use the Collider3D component to specify what will happen when this object collides with another object either as a physical collision or as a trigger.
