@@ -17,4 +17,6 @@ Floki: Hello, Ragnar!
 
 Drag this yarn file into the Dialogue Script slot of the Dialogue component, and type FlokiGreeting as the StartNode.
 
-![FirstInteraction](https://user-images.githubusercontent.com/2684008/83446522-632f4480-a481-11ea-8b16-d93ad7b9dee6.JPG)
+![FirstDialogue](https://user-images.githubusercontent.com/2684008/83447961-ccb05280-a483-11ea-8ce6-5cba5512da1e.JPG)
+
+You can now play the scene, walk to the character, and press the interaction key, and Floki will say hi.
