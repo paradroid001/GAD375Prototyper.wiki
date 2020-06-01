@@ -2,4 +2,15 @@ Objects with the Interactable component can be interacted with by pressing the i
 
 What happens when an interaction occurs depends on what is in the 'OnInteract(GameObject)' list of the Interactable component. You can add to the list by pressing the plus (+) button - the new entry will need a GameObject to work on, and a method to run from one of its components. The GameObject does not have to be the same object that has the Interactable component - you could trigger methods on other objects, but most of the time it is convenient for it to be the same object. 
 
-With the Character, press plus on the OnInteract() component, and then drag the Dialogue component into the GameObject slot (the first slot) of the newly created row. This just sets the current object as the GameObject, but you still need to select Dialogue->StartDialogue from the dropdown for it to trigger the dialogue. 
+With the Character, press plus on the OnInteract() component, and then drag the Dialogue component into the GameObject slot (the first slot) of the newly created row. This just sets the current object as the GameObject, but you still need to select Dialogue->StartDialogue from the dropdown for it to trigger the dialogue.
+
+To create some simple dialogue, duplicate one of the dialogue files (with CTRL+D) from Example/Dialogue and rename it Floki.yarn, and then edit its contents to look like this:
+
+`title: FlokiGreeting`
+`---`
+`Floki: Hello, Ragnar!`
+`===`
+
+Drag this yarn file into the Dialogue Script slot of the Dialogue component, and type FlokiGreeting as the StartNode.
+
+![FirstInteraction](https://user-images.githubusercontent.com/2684008/83446522-632f4480-a481-11ea-8b16-d93ad7b9dee6.JPG)
