@@ -15,8 +15,15 @@ From the Example/Prefabs directory, drag the Player into the scene. This allows 
 Delete or disable the Main Camera now, because the character already has its own camera.
 
 
-Now drag in the Character prefab, and by setting a value in the Character Name field of the Character component, this name will be displayed above the character's head when you press Play. There is no link between this name and any dialogue, it's purely a literal name to display.
+Now drag in the Character prefab, and by setting a value in the Character Name field of the **Character** component, this name will be displayed above the character's head when you press Play. There is no link between this name and any dialogue, it's purely a literal name to display. The **Interactable** component is what allows interaction when the player comes within range.
 
-To be able to see dialogue and keep track of which dialogue nodes have been visited, we lastly need the Game Manager prefab, which has been preconfigured with everything needed. Drag it into the hierarchy from Example/Prefabs.
+![CharacterandInteractable](https://user-images.githubusercontent.com/2684008/83444128-7dffba00-a47d-11ea-93fe-777037e30488.JPG)
 
-Your scene is now ready for your first interaction, and dialogue. 
+
+To be able to see dialogue and keep track of which dialogue nodes have been visited, we lastly need the Manager prefab, which has been preconfigured with everything needed. Drag it into the hierarchy from Example/Prefabs.
+
+
+![SceneStart](https://user-images.githubusercontent.com/2684008/83444465-054d2d80-a47e-11ea-9d23-51bc4dfccbad.JPG)
+
+
+Your scene is now ready for your first interaction, and dialogue.
