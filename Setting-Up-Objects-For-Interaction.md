@@ -1,4 +1,4 @@
-Interaction from a Blank Scene
+# Interaction from a Blank Scene
 
 To begin creating objects for interaction once you have created a new scene:
 Create a plane.
@@ -10,6 +10,8 @@ From the Example/Prefabs directory, drag the Player into the scene. This allows 
 
 * You can change the character move speed in the **SimpleCharacterController** component.
 * You can change the interaction key in the **Interaction Component**
+
+
 Delete or disable the Main Camera now, because the character already has its own camera.
 Now drag in the Character prefab, and by setting a value in the Character Name field of the Character component, this name will be displayed above the character's head when you press Play.
 Game Manager, which includes Dialogue UI.
