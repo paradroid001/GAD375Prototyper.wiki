@@ -6,10 +6,12 @@ With the Character, press plus on the OnInteract() component, and then drag the 
 
 To create some simple dialogue, duplicate one of the dialogue files (with CTRL+D) from Example/Dialogue and rename it Floki.yarn, and then edit its contents to look like this:
 
-`title: FlokiGreeting`
-`---`
-`Floki: Hello, Ragnar!`
-`===`
+```
+title: FlokiGreeting
+---
+Floki: Hello, Ragnar!
+===
+```
 
 Drag this yarn file into the Dialogue Script slot of the Dialogue component, and type FlokiGreeting as the StartNode.
 
