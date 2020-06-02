@@ -12,9 +12,15 @@ If you also want to match collisions on the name of an object (as well as the ta
 
 Now you can add commands when the collider touches an item with the specified tag in the same way you do with the **Interactable** component - clicking plus (+) on the OnEnter event. We could then have a dialogue component on this object and make the object speak when we collide with it, but let's try something different.
 
-From GAD375.Prototyper/Scripts/Actions drag an ObjectEnabler script onto your cube. Then we will set it up to reference itself. In the ObjectEnabler's Objects property, change the size to 1, and you will see a new entry appear. In the 'name' field, type **self**, and for the data field, drag the cube object itself from the heirarchy into the slot. The ObjectEnabler now knows about one object - itself, and it's nickname is 'self'. You of course could add other objects but they must all have unique nicknames. For now, we only need this one.
+From GAD375.Prototyper/Scripts/Actions drag an **ObjectEnabler** script onto your cube. Then we will set it up to reference itself. In the ObjectEnabler's Objects property, change the size to 1, and you will see a new entry appear. In the 'name' field, type **self**, and for the data field, drag the cube object itself from the heirarchy into the slot. The **ObjectEnabler** now knows about one object - itself, and it's nickname is 'self'. You of course could add other objects but they must all have unique nicknames. For now, we only need this one.
 
-In the ObjectCollider3D, create a new OnEnter event and drag in the ObjectEnabler component that is already on the cube. 
+![ObjectEnabler](https://user-images.githubusercontent.com/2684008/83483042-55ef7580-a4d4-11ea-894a-dc67c8de7ac1.JPG)
+
+In the **ObjectCollider3D**, create a new OnEnter event and drag in the ObjectEnabler component (you can drag by the title) that is already on the cube. From the dropdown we select **ObjectEnabler->DisableObject(string)** and in the string field we type **self** - it must match the nickname we gave the object in the ObjectEnabler component.
+
+![ColliderDisable](https://user-images.githubusercontent.com/2684008/83483417-34db5480-a4d5-11ea-966f-4ea65c78c984.JPG)
+
+If we play the game now, when we come into contact with the cube, it should disappear. This general idea applies to all interactions and action / command components - you can set up interactions this way.
 
 
 
