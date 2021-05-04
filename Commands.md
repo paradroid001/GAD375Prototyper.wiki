@@ -9,7 +9,7 @@ The format of the commands is <<COMMAND OBJECTNAME VALUE>>
 
 ## Moving Objects ##
 ### move
-**Syntax:** ```<<move receivername destinationmae>>```
+**Syntax:** ```<<move receivername destinationame>>```
 
 Move requires the name of a receiving object, and the "name" of a destination position.
 
@@ -38,7 +38,7 @@ The speed and distance threshold variables are unused for teleport, it just happ
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Object Enabler component on it
 
@@ -47,7 +47,7 @@ The receiving object will need an Object Enabler component on it
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Object Enabler component on it
 
@@ -65,7 +65,7 @@ The receiving object will need an Behaviour Enabler component on it
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Behaviour Enabler component on it
 
@@ -76,7 +76,7 @@ The receiving object will need an Behaviour Enabler component on it
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Object Animator component on it
 
@@ -85,7 +85,7 @@ The receiving object will need an Object Animator component on it
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need a Material Swapper component on it
 
@@ -94,7 +94,7 @@ The receiving object will need a Material Swapper component on it
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Object Sound component on it, and an Audio Source component (this gets auto added if you add an Object Sound component)
 
@@ -104,6 +104,6 @@ The receiving object will need an Object Sound component on it, and an Audio Sou
 
 Description of command
 
-##Example:** some example
+**Example:** some example
 
 The receiving object will need an Delay component on it.
