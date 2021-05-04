@@ -9,7 +9,7 @@ The format of the commands is <<COMMAND OBJECTNAME VALUE>>
 
 ## Moving Objects ##
 ### move
-**Syntax:** <<move receivername destinationmae>>
+**Syntax:** ```<<move receivername destinationmae>>```
 
 Move requires the name of a receiving object, and the "name" of a destination position.
 
@@ -22,7 +22,7 @@ The object (George in the example above) will need to have an Object Mover compo
 * it will move in a straight line, and move through objects.
 * if there are solid objects in the way, it should move through them, but it may get stuck - this would be a bug.
 ### teleport
-**Syntax:** <<teleport receivername destinationmae>>
+**Syntax:** ```<<teleport receivername destinationmae>>```
 
 Similar to Move, Teleport requires an receiver object name and a destination position name.
 
@@ -34,7 +34,7 @@ The speed and distance threshold variables are unused for teleport, it just happ
 
 ## Turning Objects On or Off ##
 ### show
-**Syntax:** <<show recievername objectname >>
+**Syntax:** ```<<show recievername objectname>>```
 
 Description of command
 
@@ -43,7 +43,7 @@ Description of command
 The receiving object will need an Object Enabler component on it
 
 ### hide
-**Syntax:** <<hide recievername objectname >>
+**Syntax:** ```<<hide recievername objectname>>```
 
 Description of command
 
@@ -52,7 +52,7 @@ Description of command
 The receiving object will need an Object Enabler component on it
 
 ### enable
-**Syntax:** <<enable recievername behaviourname>>
+**Syntax:** ```<<enable recievername behaviourname>>```
 
 Description of command
 
@@ -61,7 +61,7 @@ Description of command
 The receiving object will need an Behaviour Enabler component on it
 
 ### disable
-**Syntax:** <<disable recievername behaviourname>>
+**Syntax:** ```<<disable recievername behaviourname>>```
 
 Description of command
 
@@ -72,7 +72,7 @@ The receiving object will need an Behaviour Enabler component on it
 
 ## Changing the Appearance of Objects ##
 ### animate
-**Syntax:** <<animate recievername animationname>>
+**Syntax:** ```<<animate recievername animationname>>```
 
 Description of command
 
@@ -81,7 +81,7 @@ Description of command
 The receiving object will need an Object Animator component on it
 
 ### material
-**Syntax:** <<enable material materialname>>
+**Syntax:** ```<<enable material materialname>>```
 
 Description of command
 
@@ -90,7 +90,7 @@ Description of command
 The receiving object will need a Material Swapper component on it
 
 ### Sound
-**Syntax:** <<sound recievername soundname>>
+**Syntax:** ```<<sound recievername soundname>>```
 
 Description of command
 
@@ -100,7 +100,7 @@ The receiving object will need an Object Sound component on it, and an Audio Sou
 
 ## Time ##
 ### delay
-**Syntax:** <<delay recievername actionname,delaytime>>
+**Syntax:** ```<<delay recievername actionname,delaytime>>```
 
 Description of command
 
