@@ -15,7 +15,7 @@ Floki: Hello, Ragnar!
 ===
 ```
 
-Drag this yarn file into the Dialogue Script slot of the Dialogue component, and type FlokiGreeting as the StartNode.
+Drag this yarn file into the Dialogue Script slot of the Dialogue component, and type Floki.Greeting as the StartNode.
 
 ![FirstDialogue](https://user-images.githubusercontent.com/2684008/83447961-ccb05280-a483-11ea-8ce6-5cba5512da1e.JPG)
 
