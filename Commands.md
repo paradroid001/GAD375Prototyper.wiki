@@ -1,10 +1,28 @@
 * visited("nodename") returns true or false if this node has already been run.
 * call message("your message") prints a message to the 'Status Messages' area of the screen.
-* The rest of the commands allow object manipulation:
+* The rest of the commands allow object manipulation.
+
+The format of the commands is <<COMMAND OBJECTNAME VALUE>>
+* The COMMAND is one of the below commands
+* The OBJECTNAME is the name of the gameobject to try to affect, in the scene heirarchy. It's case sensitive, and if there's duplicates with the same name, it is undefined which one it will try to run the command on. Probably the first one.
+* The VALUE (sometimes not needed) is passed to the receiving object, and is used by that script - it could be the name of something, or a number - how it is used and what the value should be is defined per command, below.
 
 ## Moving Objects ##
-* move
-* teleport
+### move
+Move requires the name of an object, and the "name" of a destination position.
+**Example:** ```<<move George spawnposition3>>```
+The object (George in the example above) will need to have an Object Mover component, which defines:
+* the movement speed (a positive number, negative numbers would have undefined behaviour)
+* the distance threshold - how close the object needs to be to the destination to be considered AT the destination
+* a list of known destinations - each has a name, and a transform. The position name received in the command is the position this object will try to move to, at the speed setting.
+* it will move in a straight line, and move through objects.
+* if there are solid objects in the way, it should move through them, but it may get stuck - this would be a bug.
+### teleport
+Similar to Move, Teleport requires an object name and a destination position name.
+**Example:** ```<<teleport George spawnposition3>>```
+The object (George in the example above) will need to have an Object Mover component, which defines:
+* a list of known destinations - each has a name, and a transform. The position name received in the command is the position this object will try to teleport to.
+The speed and distance threshold variables are unused for teleport, it just happens instantly, to the exact position of the destination transform.
 
 ## Turning Objects On or Off ##
 * show / hide
