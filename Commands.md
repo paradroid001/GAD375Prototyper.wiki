@@ -73,7 +73,7 @@ The receiving object will need an Behaviour Enabler component on it - in this ca
 ### animate
 **Syntax:** ```<<animate recievername animationname>>```
 
-Description of command
+Animate 
 
 **Example:** some example
 
