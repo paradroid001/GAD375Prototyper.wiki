@@ -11,4 +11,4 @@
 You can play around with the Forest example scene, which shows some simple examples of what can be done with dialog and different commands.
 
 When you're ready to make something of your own, create a folder for your adventure, and create a new scene in that folder.
-[Next - ]
+[Next - Setting up Objects for Interaction](https://github.com/paradroid001/GAD375Prototyper/wiki/Setting-Up-Objects-For-Interaction)
