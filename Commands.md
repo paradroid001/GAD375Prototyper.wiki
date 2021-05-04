@@ -10,6 +10,7 @@ The format of the commands is <<COMMAND OBJECTNAME VALUE>>
 ## Moving Objects ##
 ### move
 Move requires the name of an object, and the "name" of a destination position.
+
 **Example:** ```<<move George spawnposition3>>```
 The object (George in the example above) will need to have an Object Mover component, which defines:
 * the movement speed (a positive number, negative numbers would have undefined behaviour)
@@ -19,6 +20,7 @@ The object (George in the example above) will need to have an Object Mover compo
 * if there are solid objects in the way, it should move through them, but it may get stuck - this would be a bug.
 ### teleport
 Similar to Move, Teleport requires an object name and a destination position name.
+
 **Example:** ```<<teleport George spawnposition3>>```
 The object (George in the example above) will need to have an Object Mover component, which defines:
 * a list of known destinations - each has a name, and a transform. The position name received in the command is the position this object will try to teleport to.
