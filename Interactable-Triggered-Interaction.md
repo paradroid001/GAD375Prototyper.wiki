@@ -20,3 +20,5 @@ Drag this yarn file into the Dialogue Script slot of the Dialogue component, and
 ![FirstDialogue](https://user-images.githubusercontent.com/2684008/83447961-ccb05280-a483-11ea-8ce6-5cba5512da1e.JPG)
 
 You can now play the scene, walk to the character, and press the interaction key, and Floki will say hi.
+
+[Next - Creating Dialogue](https://github.com/paradroid001/GAD375Prototyper/wiki/Creating-Dialogue)
