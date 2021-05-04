@@ -7,3 +7,8 @@
 1. Asset -> Import Asset -> Custom Asset -> GAD375Prototyper UnityPackage
 1. Open Example/Forest.unity
 1. If prompted, install the TMPRo Essentials
+
+You can play around with the Forest example scene, which shows some simple examples of what can be done with dialog and different commands.
+
+When you're ready to make something of your own, create a folder for your adventure, and create a new scene in that folder.
+[Next - ]
