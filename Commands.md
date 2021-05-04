@@ -36,39 +36,38 @@ The speed and distance threshold variables are unused for teleport, it just happ
 ### show
 **Syntax:** ```<<show recievername objectname>>```
 
-Description of command
+Show will make sure an object is showing in the scene. This is simply done by making sure the object is 'turned on' (active) in the scene.
 
-**Example:** some example
+**Example:** ```<<show BarrierObject self>>```
 
-The receiving object will need an Object Enabler component on it
+The receiving object will need an Object Enabler component on it, and in the list of known objects, some object will need to be associated with whatever 'objectname' is passed through. Often, the receiving object itself is the one that needs to be shown, so it's easy enough to make an entry called 'self' and drag the object in. But theoretically it could be any object.
 
 ### hide
 **Syntax:** ```<<hide recievername objectname>>```
 
-Description of command
+Hide will make sure an object is hidden in the scene. This is simply done by making sure the object is 'turned off' (inactive) in the scene.
 
-**Example:** some example
+**Example:** ```<<hide BarrierObject self>>```
 
-The receiving object will need an Object Enabler component on it
+The receiving object will need an Object Enabler component on it, and in the list of known objects, some object will need to be associated with whatever 'objectname' is passed through. Often, the receiving object itself is the one that needs to be hidden, so it's easy enough to make an entry called 'self' and drag the object in. But theoretically it could be any object.
 
 ### enable
 **Syntax:** ```<<enable recievername behaviourname>>```
 
-Description of command
+Enable will make sure a specific behaviour (script) is running on a target object. If it's already running it will have no effect.
 
-##Example:** some example
+##Example:** ```<<enable FloatingOrb GravityScript>>```
 
-The receiving object will need an Behaviour Enabler component on it
+The receiving object will need an Behaviour Enabler component on it - in this case the object FloatingOrb would have a Behaviour Enabler, and in the list of behaviours, some monobehaviour component has been dragged in to be associated with the name GravityScript. When this command is recieved, the behaviour associated with GravityScript is enabled.
 
 ### disable
 **Syntax:** ```<<disable recievername behaviourname>>```
 
-Description of command
+Disable will make sure a specific behaviour (script) is not running (disabled) on a target object. If it's not running it will have no effect.
 
-**Example:** some example
+##Example:** ```<<disable FloatingOrb GravityScript>>```
 
-The receiving object will need an Behaviour Enabler component on it
-
+The receiving object will need an Behaviour Enabler component on it - in this case the object FloatingOrb would have a Behaviour Enabler, and in the list of behaviours, some monobehaviour component has been dragged in to be associated with the name GravityScript. When this command is recieved, the behaviour associated with GravityScript is disabled.
 
 ## Changing the Appearance of Objects ##
 ### animate
