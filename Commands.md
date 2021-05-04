@@ -4,12 +4,14 @@
 
 The format of the commands is <<COMMAND OBJECTNAME VALUE>>
 * The COMMAND is one of the below commands
-* The OBJECTNAME is the name of the gameobject to try to affect, in the scene heirarchy. It's case sensitive, and if there's duplicates with the same name, it is undefined which one it will try to run the command on. Probably the first one.
+* The OBJECTNAME is the name of the gameobject (which will 'receive' the command) to try to affect, in the scene heirarchy. It's case sensitive, and if there's duplicates with the same name, it is undefined which one it will try to run the command on. Probably the first one.
 * The VALUE (sometimes not needed) is passed to the receiving object, and is used by that script - it could be the name of something, or a number - how it is used and what the value should be is defined per command, below.
 
 ## Moving Objects ##
 ### move
-Move requires the name of an object, and the "name" of a destination position.
+**Syntax:** <<move receivername destinationmae>>
+
+Move requires the name of a receiving object, and the "name" of a destination position.
 
 **Example:** ```<<move George spawnposition3>>```
 
@@ -20,7 +22,9 @@ The object (George in the example above) will need to have an Object Mover compo
 * it will move in a straight line, and move through objects.
 * if there are solid objects in the way, it should move through them, but it may get stuck - this would be a bug.
 ### teleport
-Similar to Move, Teleport requires an object name and a destination position name.
+**Syntax:** <<teleport receivername destinationmae>>
+
+Similar to Move, Teleport requires an receiver object name and a destination position name.
 
 **Example:** ```<<teleport Ringo spawnposition3>>```
 
@@ -29,13 +33,77 @@ The object (Ringo in the example above) will need to have an Object Mover compon
 The speed and distance threshold variables are unused for teleport, it just happens instantly, to the exact position of the destination transform.
 
 ## Turning Objects On or Off ##
-* show / hide
-* enable / disable
+### show
+**Syntax:** <<show recievername objectname >>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Object Enabler component on it
+
+### hide
+**Syntax:** <<hide recievername objectname >>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Object Enabler component on it
+
+### enable
+**Syntax:** <<enable recievername behaviourname>>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Behaviour Enabler component on it
+
+### disable
+**Syntax:** <<disable recievername behaviourname>>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Behaviour Enabler component on it
+
 
 ## Changing the Appearance of Objects ##
-* animate
-* material
-* sound
+### animate
+**Syntax:** <<animate recievername animationname>>
 
-## Delay ##
-* delay
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Object Animator component on it
+
+### material
+**Syntax:** <<enable material materialname>>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need a Material Swapper component on it
+
+### Sound
+**Syntax:** <<sound recievername soundname>>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Object Sound component on it, and an Audio Source component (this gets auto added if you add an Object Sound component)
+
+## Time ##
+### delay
+**Syntax:** <<delay recievername actionname,delaytime>>
+
+Description of command
+
+##Example:** some example
+
+The receiving object will need an Delay component on it.
