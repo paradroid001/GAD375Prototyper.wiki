@@ -27,3 +27,5 @@ To be able to see dialogue and keep track of which dialogue nodes have been visi
 
 
 Your scene is now ready for your first interaction, and dialogue.
+
+[Next - Interactable Triggered Interaction](https://github.com/paradroid001/GAD375Prototyper/wiki/Interactable-Triggered-Interaction)
